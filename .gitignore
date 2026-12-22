@@ -1,0 +1,20 @@
+# só sobe o que a página usa; o resto fica no computador
+data/codigos.txt
+assets/reels/*
+assets/reels-l/*
+!assets/reels/CZuyge5vJ_Y.jpg
+!assets/reels/CiZ3H2tOZvI.jpg
+!assets/reels/CnE16EAOr8E.jpg
+!assets/reels/CSXKC3WLJTY.jpg
+!assets/reels/CelXKD2N_o6.jpg
+!assets/reels/Ch7ozGFOhYo.jpg
+!assets/reels/CanHv5ROATY.jpg
+!assets/reels/CScXyhalD_H.jpg
+!assets/reels-l/CZuyge5vJ_Y.jpg
+!assets/reels-l/CiZ3H2tOZvI.jpg
+!assets/reels-l/CnE16EAOr8E.jpg
+!assets/reels-l/CSXKC3WLJTY.jpg
+!assets/reels-l/CelXKD2N_o6.jpg
+!assets/reels-l/Ch7ozGFOhYo.jpg
+!assets/reels-l/CanHv5ROATY.jpg
+!assets/reels-l/CScXyhalD_H.jpg

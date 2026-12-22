@@ -1,0 +1,17 @@
+/* Estofados Assmann · design tokens
+   Vermelho e grafite do logo; neutros dos tecidos do catálogo.
+   */
+@import url('https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap');
+:root{
+  --f:'Archivo',system-ui,Arial,sans-serif;
+  --red:#C4141B; --red2:#8E0B12; --red3:#E0343A;
+  --metal:linear-gradient(120deg,#8E0B12,#C4141B 55%,#E0343A);
+  --ink:#1B1A1C; --ink2:#262427; --ink3:#343135;
+  --linho:#F3F1EE; --algodao:#FBFAF8; --nevoa:#D9D5D0; --pedra:#6A6560; --w:#fff;
+  --wa:#1FAE57;
+  --fab:#B5532F; /* tecido escolhido no topo: o JavaScript troca */
+  --max:1240px; --pad:clamp(18px,4vw,48px); --sec:clamp(64px,8vw,112px); --hdr:68px;
+  --r1:10px; --r2:16px; --r3:24px;
+  --sh:0 30px 60px -34px rgba(40,28,22,.45);
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
